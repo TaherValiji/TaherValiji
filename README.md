@@ -13,6 +13,6 @@ working on my home lab and virtualisation projects. Im a computer science studen
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=TaherValiji&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=TaherValiji&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=TaherValiji&icon=0&color=green)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
