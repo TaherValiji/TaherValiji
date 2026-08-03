@@ -1,5 +1,6 @@
 # 💫 About Me:
-working on my home lab and virtualisation projects. Im a computer science student at University of Birmingham. Cyber Security enthusiast.
+CS student @ University of Birmingham | Diving into cybersecurity 🔐
+Building a homelab | Studying for CompTIA Security+ & CompTIA Network+
 
 
 ## 🌐 Socials:
